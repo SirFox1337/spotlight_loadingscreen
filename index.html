@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Spotlight Loading Screen</title>
+	<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+	<!-- stage -->
+	<div class="stage" aria-hidden="true">
+		<div class="stage__media" id="media"></div>
+		<div class="stage__floor"><div class="stage__grid"></div></div>
+		<div class="stage__pool"></div>
+		<div class="stage__cone" id="cone"><div class="beam__light"></div><div class="beam__haze"></div><div class="beam__core"></div></div>
+		<div class="word word--ghost" id="wordGhost"></div>
+		<div class="word word--lit" id="wordLit"></div>
+		<div class="stage__dust"></div>
+		<div class="stage__vignette"></div>
+		<div class="stage__lamp"></div>
+		<div class="stage__grain"></div>
+	</div>
+
+	<main class="screen">
+		<!-- top -->
+		<header class="top">
+			<div class="brand">
+				<img class="brand__logo" id="brandLogo" alt="" />
+				<span class="brand__name" id="brandName"></span>
+				<span class="brand__slash">/</span>
+				<span class="brand__tag" id="brandTag"></span>
+				<div class="status">
+					<i class="status__dot"></i>
+					<span id="statusText"></span>
+					<span class="status__sep"></span>
+					<span id="sessionLabel"></span>
+					<b id="elapsedText">00:00</b>
+				</div>
+			</div>
+
+			<span></span>
+
+			<nav class="links" id="links"></nav>
+		</header>
+
+		<!-- left: welcome -->
+		<section class="welcome">
+			<p class="welcome__hello" id="welcomeText"></p>
+			<h1 class="welcome__name" id="playerName"></h1>
+			<p class="welcome__phrase" id="welcomePhrase"></p>
+			<dl class="facts" id="facts"></dl>
+		</section>
+
+		<!-- center logo -->
+		<div class="emblem">
+			<div class="emblem__ring"></div>
+			<img class="emblem__logo" id="heroLogo" alt="" />
+			<img class="emblem__reflection" id="heroReflection" alt="" />
+		</div>
+
+		<!-- right: team -->
+		<section class="team">
+			<h2 class="label"><span id="teamTitle"></span><span class="label__count" id="teamCount"></span></h2>
+			<div class="team__window"><ol class="team__list" id="teamList"></ol></div>
+		</section>
+
+		<!-- tapes -->
+		<div class="tape tape--dark"><div class="tape__track" id="tipTrack"></div></div>
+		<div class="tape tape--accent"><div class="tape__track" id="newsTrack"></div></div>
+
+		<!-- bottom -->
+		<footer class="bottom">
+			<div class="music" id="music">
+				<div class="vinyl" id="vinyl"><img class="vinyl__label" id="vinylLabel" alt="" /></div>
+				<div class="music__body">
+					<span class="label label--small" id="musicLabel"></span>
+					<span class="music__title" id="songTitle"></span>
+					<span class="music__artist" id="songArtist"></span>
+					<div class="music__row">
+						<button type="button" class="ctrl" id="prevSong" aria-label="Previous">
+							<svg viewBox="0 0 24 24"><path d="M18 19 8.5 12 18 5v14zM6 5v14" /></svg>
+						</button>
+						<button type="button" class="ctrl ctrl--main" id="toggleSong" aria-label="Play / pause">
+							<svg viewBox="0 0 24 24" class="ico-pause"><path d="M8 5v14M16 5v14" /></svg>
+							<svg viewBox="0 0 24 24" class="ico-play"><path d="M7 4.5v15L19 12z" /></svg>
+						</button>
+						<button type="button" class="ctrl" id="nextSong" aria-label="Next">
+							<svg viewBox="0 0 24 24"><path d="m6 5 9.5 7L6 19V5zM18 5v14" /></svg>
+						</button>
+						<span class="meter" id="meter"></span>
+					</div>
+					<div class="keys">
+						<span><kbd>←</kbd><kbd>→</kbd><em id="keyMusic"></em></span>
+						<span><kbd>↑</kbd><kbd>↓</kbd><em id="keyVolume"></em></span>
+						<span><kbd>Space</kbd><em id="keyMute"></em></span>
+					</div>
+				</div>
+			</div>
+
+			<div class="progress">
+				<span class="progress__stage"><span class="progress__index" id="stageIndex">01</span><span id="stageText"></span></span>
+				<span class="progress__value"><span id="percentText">00</span><i>%</i></span>
+			</div>
+		</footer>
+
+		<div class="line"><span class="line__fill" id="barFill"></span></div>
+	</main>
+
+	<audio id="audio" preload="auto"></audio>
+
+	<script src="config.js"></script>
+	<script src="script/main.js"></script>
+</body>
+</html>

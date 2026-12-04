@@ -1,0 +1,6 @@
+# your own music stays local
+song/*
+!song/.gitkeep
+
+.DS_Store
+Thumbs.db
