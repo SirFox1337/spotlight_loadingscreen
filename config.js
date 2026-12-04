@@ -121,14 +121,15 @@ window.SpotlightConfig = {
 		},
 	],
 
-	// Put your own mp3 files into the song folder and list them here.
-	// No music ships with this resource. Only use songs you are allowed to use.
+	// mp3 files in the song folder. The two included songs are CC0 (free to use), see README.
+	// Add your own, but only use music you have the rights to.
 	music: {
 		enabled: true,
 		volume: 0.2,
 		shuffle: true,
 		songs: [
-			// { file: 'song/song1.mp3', title: 'Song title', artist: 'Artist' },
+			{ file: 'song/space_city.mp3', title: 'Space City', artist: 'MintoDog' },
+			{ file: 'song/vintage_menu.mp3', title: 'Vintage Menu', artist: 'iamoneabe' },
 		],
 	},
 };

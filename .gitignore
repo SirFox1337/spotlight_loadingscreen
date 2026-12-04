@@ -1,6 +1,7 @@
-# your own music stays local
+# your own music stays local, only the included CC0 songs are tracked
 song/*
-!song/.gitkeep
+!song/space_city.mp3
+!song/vintage_menu.mp3
 
 .DS_Store
 Thumbs.db

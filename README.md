@@ -55,7 +55,7 @@ Everything is in `config.js`. Text inside `**double asterisks**` is shown in the
 
 ### Music
 
-No music ships with this resource. Put your own mp3 files into the `song` folder and list them in `config.js`:
+Two free songs are included (see Credits). Put your own mp3 files into the `song` folder and list them in `config.js`:
 
 ```js
 music: {
@@ -63,7 +63,8 @@ music: {
 	volume: 0.2,
 	shuffle: true,
 	songs: [
-		{ file: 'song/song1.mp3', title: 'Song title', artist: 'Artist' },
+		{ file: 'song/space_city.mp3', title: 'Space City', artist: 'MintoDog' },
+		{ file: 'song/my_song.mp3', title: 'My song', artist: 'Artist' },
 	],
 },
 ```
@@ -76,6 +77,7 @@ Only use music you have the rights to. With no songs listed, the player is hidde
 
 ## Credits
 
+- Music: [Space City](https://opengameart.org/content/space-city) by MintoDog and [Vintage Menu](https://opengameart.org/content/vintage-menu) by iamoneabe, both CC0 (public domain) from OpenGameArt
 - Fonts: [Exo 2](https://github.com/googlefonts/Exo-2.0) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), both under the SIL Open Font License 1.1 (see `fonts/`)
 
 ## Support
